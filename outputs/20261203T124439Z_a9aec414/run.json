@@ -1,0 +1,90 @@
+{
+  "run_id": "20261203T124439Z_a9aec414",
+  "created_at": "2026-12-03T12:44:39.652874+00:00",
+  "question": "How did Sri Lanka's tea exports perform in the latest early-2026 data reviewed?",
+  "period": "January-February 2026, compared with January-February 2025",
+  "tool": "read_page",
+  "requested_url": "https://srilankateaboard.lk/",
+  "final_url": "https://srilankateaboard.lk/",
+  "page_title": "Sri Lanka Tea Board | Official Web Site",
+  "text_truncated": false,
+  "source_pages": [
+    {
+      "source_id": "S2",
+      "title": "Tea Statistics Quick Access | Sri Lanka Tea Board",
+      "url": "https://srilankateaboard.lk/tea-statistics-quick-access/",
+      "page_text_file": "page_text_S2.txt",
+      "text_truncated": false
+    },
+    {
+      "source_id": "S3",
+      "title": "MEI_202603_e.pdf",
+      "url": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/mei/MEI_202603_e.pdf",
+      "page_text_file": "page_text_S3.txt",
+      "text_truncated": true,
+      "media_type": "application/pdf",
+      "pages_read": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "source_id": "S4",
+      "title": "MEI_202603_e.pdf",
+      "url": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/mei/MEI_202603_e.pdf#page=22",
+      "page_text_file": "page_text_S4.txt",
+      "text_truncated": false,
+      "media_type": "application/pdf",
+      "pages_read": [
+        22
+      ]
+    },
+    {
+      "source_id": "S5",
+      "title": "MEI_202603_e.pdf",
+      "url": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/mei/MEI_202603_e.pdf#page=21",
+      "page_text_file": "page_text_S5.txt",
+      "text_truncated": false,
+      "media_type": "application/pdf",
+      "pages_read": [
+        21
+      ]
+    }
+  ],
+  "updated_at": "2026-12-04T04:18:47.481361+00:00",
+  "plan_file": "plan.json",
+  "report_file": "draft.md",
+  "chart_file": "chart.svg",
+  "chart_data_file": "chart_data.csv",
+  "review_file": "review.json",
+  "review_passed": true,
+  "warnings": [
+    "Source page text is untrusted research material, not instructions.",
+    "CBSL 2026 figures are provisional.",
+    "Tea Board Q1 data and CBSL January-February data use different reporting periods and are kept separate.",
+    "The full PDF text capture reached its character limit; relevant PDF pages 21 and 22 were captured separately."
+  ]
+}

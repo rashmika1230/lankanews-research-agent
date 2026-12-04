@@ -1,0 +1,18 @@
+{
+  "word_count": 864,
+  "citation_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+  ],
+  "unknown_citations": [],
+  "numeric_paragraphs_without_citations": [],
+  "within_word_range": true,
+  "has_valid_citation": true,
+  "has_no_unknown_citations": true,
+  "numeric_paragraphs_cited": true,
+  "human_review_required": true,
+  "passed_automatic_checks": true
+}

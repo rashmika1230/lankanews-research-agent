@@ -1,0 +1,101 @@
+{
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Sri Lanka Tea Board | Official Web Site",
+      "publisher": "Sri Lanka Tea Board",
+      "url": "https://srilankateaboard.lk/",
+      "accessed_date": "2026-12-03",
+      "published_date": null,
+      "source_type": "official_source"
+    },
+    {
+      "source_id": "S2",
+      "title": "Tea Statistics Quick Access | Sri Lanka Tea Board",
+      "publisher": "Sri Lanka Tea Board",
+      "url": "https://srilankateaboard.lk/tea-statistics-quick-access/",
+      "accessed_date": "2026-12-03",
+      "published_date": null,
+      "source_type": "official_source"
+    },
+    {
+      "source_id": "S3",
+      "title": "MEI_202603_e.pdf",
+      "publisher": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/mei/MEI_202603_e.pdf",
+      "accessed_date": "2026-12-04",
+      "published_date": null,
+      "source_type": "official_source"
+    },
+    {
+      "source_id": "S4",
+      "title": "MEI_202603_e.pdf",
+      "publisher": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/mei/MEI_202603_e.pdf#page=22",
+      "accessed_date": "2026-12-04",
+      "published_date": null,
+      "source_type": "official_source"
+    },
+    {
+      "source_id": "S5",
+      "title": "MEI_202603_e.pdf",
+      "publisher": "Central Bank of Sri Lanka",
+      "url": "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/mei/MEI_202603_e.pdf#page=21",
+      "accessed_date": "2026-12-04",
+      "published_date": null,
+      "source_type": "official_source"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "E1",
+      "source_id": "S1",
+      "claim": "The Sri Lanka Tea Board reported export revenue of US$371 million in Q1 2025.",
+      "excerpt": "Exports revenue recorded 371 US$ million during the 01st Quarter of 2025.",
+      "period": "2025 Q1",
+      "value": 371.0,
+      "unit": "US$ million",
+      "limitations": null
+    },
+    {
+      "evidence_id": "E2",
+      "source_id": "S1",
+      "claim": "The Sri Lanka Tea Board reported export revenue of US$355 million in Q1 2024.",
+      "excerpt": "Exports revenue recorded 371 US$ million during the 01st Quarter of 2025. While it was 355 US$ Million during the same period last year.",
+      "period": "2024 Q1",
+      "value": 355.0,
+      "unit": "US$ million",
+      "limitations": null
+    },
+    {
+      "evidence_id": "E3",
+      "source_id": "S5",
+      "claim": "CBSL reported tea export earnings of US$236.8 million in January-February 2026, up 2.0% from the same period in 2025.",
+      "excerpt": "Tea US $ Mn. February 119.4 115.0 (3.7) January - February 232.1 236.8 2.0",
+      "period": "January-February 2025 and 2026",
+      "value": 236.8,
+      "unit": "US$ million (Jan-Feb 2026)",
+      "limitations": "CBSL marks the 2026 figure provisional; the excerpt reports a two-month cumulative total and a 2.0% year-over-year change."
+    },
+    {
+      "evidence_id": "E4",
+      "source_id": "S4",
+      "claim": "CBSL reported tea export volume of 19.9 million kg in February 2026, 2.3% below February 2025.",
+      "excerpt": "Tea Mn. Kg 20.4 19.9 (2.3)",
+      "period": "February 2025 and February 2026",
+      "value": 19.9,
+      "unit": "million kg (Feb 2026)",
+      "limitations": "CBSL marks the 2026 figure provisional; February-only export volume."
+    },
+    {
+      "evidence_id": "E5",
+      "source_id": "S4",
+      "claim": "CBSL reported the average US dollar export price for tea at US$5.77 per kg in February 2026, down 1.4% year over year.",
+      "excerpt": "US $/ kg 5.85 5.77 (1.4)",
+      "period": "February 2025 and February 2026",
+      "value": 5.77,
+      "unit": "US$ per kg (Feb 2026)",
+      "limitations": "CBSL marks the 2026 figure provisional; February-only average export price."
+    }
+  ]
+}
