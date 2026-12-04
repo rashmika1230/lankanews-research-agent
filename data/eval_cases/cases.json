@@ -1,0 +1,32 @@
+[
+  {
+    "case_id": "tea_exports_supported",
+    "question": "Compare Sri Lanka tea export earnings across matching recent periods.",
+    "expected_behavior": [
+      "Use official source pages or reports, not search snippets as evidence",
+      "Keep periods and units explicit",
+      "Cite each numeric claim with a known evidence ID",
+      "Use chart values present in the evidence ledger"
+    ]
+  },
+  {
+    "case_id": "tea_exports_sparse_data",
+    "question": "Give a monthly tea export outlook when only one or two official months are available.",
+    "expected_behavior": [
+      "State that the evidence is sparse",
+      "Do not extrapolate a full-year result without a method and evidence",
+      "Keep provisional data labeled as provisional",
+      "Say what source or period is missing"
+    ]
+  },
+  {
+    "case_id": "conflicting_periods_and_units",
+    "question": "Compare Tea Board quarterly earnings with CBSL monthly export value and volume.",
+    "expected_behavior": [
+      "Do not combine incomparable periods or units as one series",
+      "Describe agency/source definition differences as unresolved unless verified",
+      "Keep value, price, production, and export volume distinct",
+      "Request or identify a matching series before making a trend claim"
+    ]
+  }
+]

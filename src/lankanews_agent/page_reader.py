@@ -139,7 +139,15 @@ def read_page(url: str) -> PageContent:
         raise ValueError("URL must use HTTPS and an approved source domain")
 
     requested_fragment = urlparse(url).fragment
-    request = Request(url, headers={"User-Agent": "LankaNewsResearchAgent/0.1 (educational research tool)"})
+    # Some public document servers reject unfamiliar client identifiers. Keep
+    # requests identifiable but browser-compatible so official PDFs can be read.
+    request = Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; LankaNewsResearchAgent/0.1; educational research tool)",
+            "Accept": "text/html,application/xhtml+xml,application/pdf,*/*;q=0.8",
+        },
+    )
     opener = build_opener(_SafeRedirectHandler())
     try:
         with opener.open(request, timeout=REQUEST_TIMEOUT_SECONDS) as response:

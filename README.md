@@ -1,71 +1,75 @@
 # LankaNews Research Agent
 
-A local command-line research assistant for topics related to Sri Lanka’s economy and technology. The project is being built step by step, starting with tea exports.
+A small, inspectable Python research workflow for questions about Sri Lanka’s economy and technology. The portfolio example studies tea exports using official Sri Lanka Tea Board and Central Bank of Sri Lanka (CBSL) material.
 
-## Current status
+## Sample result
 
-The starter accepts a research question and optional period, creates a small plan, searches approved domains when its optional search dependency is installed, and reads bounded HTML/PDF source content. Report drafting is not automated yet.
+The completed sample run contains an 850-word report, inline evidence citations, source references, a chart, the chart’s CSV data, an evidence ledger, saved source text, and an automatic review result:
 
-## Run from the project folder
+- [Research report](outputs/20261203T124439Z_a9aec414/draft.md)
+- [Chart](outputs/20261203T124439Z_a9aec414/chart.svg)
+- [Chart data](outputs/20261203T124439Z_a9aec414/chart_data.csv)
+- [Evidence ledger](outputs/20261203T124439Z_a9aec414/evidence_ledger.json)
+- [Review result](outputs/20261203T124439Z_a9aec414/review.json)
+- [Source references](outputs/20261203T124439Z_a9aec414/source_references.md)
+
+The report compares CBSL tea export earnings for January–February 2025 and 2026. CBSL marks 2026 data provisional. It separately discusses February volume and price; those measures are not mixed into the earnings chart. The report explains that the captured sample is not a complete annual outlook.
+
+## What the project demonstrates
+
+- **Planning and task decomposition:** a rule-based planner breaks a question into four research tasks.
+- **Tool use:** approved-domain search, bounded HTML/PDF reading, evidence capture, and citation review.
+- **Evidence discipline:** source records and exact excerpts are stored separately from claims and prose.
+- **Reflection:** deterministic checks flag word-count and citation problems; people still check source support.
+- **Evaluation and error analysis:** sample evaluation cases and a documented error log are in `data/eval_cases/` and `docs/EVALUATION_AND_ERROR_ANALYSIS.md`.
+- **Operations:** each run stores source text, metadata, warnings, evidence, report outputs, and review results in its own folder.
+- **Multi-agent planning:** the proposed parallel researcher/coordinator design and a fair comparison method are documented. The current implementation runs sequentially and does not launch multiple model agents.
+
+## Requirements and setup
+
+Python 3.11 or later is required. From PowerShell in the repository root:
+
+```powershell
+python -m pip install -e ".[pdf,search]"
+$env:PYTHONPATH = "src"
+```
+
+The search and PDF features use optional open-source dependencies. To install only the basic project, use `python -m pip install -e .`.
+
+## Try it
+
+Print the research plan:
 
 ```powershell
 $env:PYTHONPATH = "src"
-python -m lankanews_agent.cli --question "How have Sri Lanka's tea exports changed?" --period 2020-2025
+python -m lankanews_agent.cli --question "How have Sri Lanka's tea exports changed?" --period "early 2026"
 ```
 
-## Project notes
+Search for official source candidates:
+
+```powershell
+python -m lankanews_agent.cli --search "Sri Lanka tea export volume and earnings official statistics"
+```
+
+Search results are leads only. Inspect a result with `--read-url`, then copy a supporting excerpt into `--add-evidence-to`. For PDFs, use a page fragment such as `#page=22` to capture only the relevant page. The reader accepts HTTPS pages from `srilankateaboard.lk`, `cbsl.gov.lk`, and `customs.gov.lk`.
+
+To review a draft in a run folder:
+
+```powershell
+python -m lankanews_agent.cli --review-run "outputs/YOUR_RUN_FOLDER"
+```
+
+The default review range is 700–900 words. It verifies known evidence IDs, numeric paragraph citations, and word count, then writes `review.json` and `source_references.md`. It cannot determine whether a source truly supports a claim.
+
+## Project guides
 
 - [Project plan](PROJECT_PLAN.md)
 - [Theory guide](THEORY_GUIDE.md)
 - [Architecture](ARCHITECTURE.md)
-The starter also includes an approved-domain page reader. It currently supports the Sri Lanka Tea Board, Central Bank of Sri Lanka, and Sri Lanka Customs sites.
+- [Tools and evidence](docs/TOOLS_AND_EVIDENCE.md)
+- [Evaluation and error analysis](docs/EVALUATION_AND_ERROR_ANALYSIS.md)
+- [Operations](docs/OPERATIONS.md)
 
-Read a page with the current CLI:
+## Current limits
 
-```powershell
-$env:PYTHONPATH = "src"
-python -m lankanews_agent.cli --read-url "https://srilankateaboard.lk/"
-```
-
-Only these official domains are accepted by the starter reader: `srilankateaboard.lk`, `cbsl.gov.lk`, and `customs.gov.lk` (including their subdomains). HTML works with the standard library; PDF extraction needs the optional `pdf` extra below.
-
-## Search for official source candidates
-
-The search command needs the optional `ddgs` package. Install the project in editable mode with its search extra:
-
-```powershell
-python -m pip install -e ".[search]"
-```
-
-Then search for leads:
-
-```powershell
-$env:PYTHONPATH = "src"
-python -m lankanews_agent.cli --search "Sri Lanka tea export volume and value latest annual report"
-```
-
-The command saves results under `outputs/` and filters to approved domains. Search titles and snippets are only discovery hints. Use `--read-url` on a candidate to inspect the original page before creating evidence.
-
-## Review a draft
-
-Create `draft.md` in a run folder and cite evidence IDs in the text like `[E1]`. Then run:
-
-```powershell
-$env:PYTHONPATH = "src"
-python -m lankanews_agent.cli --review-run "outputs/YOUR_RUN_FOLDER"
-```
-
-The default checks require 700–900 words, at least one known evidence citation, no unknown evidence IDs, and a citation in each paragraph that contains a numeral. `review.json` records the results, and `source_references.md` builds a source list for the citations used. These automatic checks cannot judge whether a source truly supports the meaning of a sentence.
-
-## Add a second source to the same run
-
-A report should combine evidence in one ledger. To add another approved HTML page, use both options below. The new source gets the next source ID (`S2`, `S3`, etc.) and its text is saved separately, such as `page_text_S2.txt`:
-
-```powershell
-$env:PYTHONPATH = "src"
-python -m lankanews_agent.cli --read-url "https://srilankateaboard.lk/tea-statistics-quick-access/" --add-source-to "outputs/YOUR_RUN_FOLDER"
-```
-
-Use that source ID when adding an evidence item, for example `--source-id S2`. This page is an official Tea Board statistics directory; inspect its saved text and linked data before deciding whether it supports a claim.
-
-For official PDF reports, install the extra with `python -m pip install -e ".[pdf]"`. The reader extracts at most 30 pages (or a selected `#page=N`) and saves the page numbers read in the run record. Verify table values against the original PDF page before using them.
+This is a local, rule-based prototype, not an autonomous news service. It does not generate prose with an LLM, run unattended, or execute multiple research agents. A person selects and checks the sources, confirms table values, and reviews the final report. The sample’s Tea Board quarterly figures and CBSL two-month figures use different reporting windows and are explicitly kept separate.

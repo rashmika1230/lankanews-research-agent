@@ -124,3 +124,19 @@ A complete report often needs more than one source. The CLI can now append an in
 ### PDF reading note
 
 Official economic data often comes as PDFs. The reader can now extract bounded text from approved-site PDFs using the optional `pypdf` dependency. This is text extraction, not visual table verification: table row and column alignment must be checked against the original PDF page before storing a number as evidence.
+
+## Step 12 notes — evaluation and error analysis
+
+Evaluation asks whether the workflow behaves well across a set of questions, not just one successful example. The repository now includes three evaluation cases and a scoring guide in `docs/EVALUATION_AND_ERROR_ANALYSIS.md`. They cover a supported comparison, sparse data, and mismatched periods or units. These cases are ready for future runs; only the sample report's deterministic review has been executed so far.
+
+Error analysis records what failed, why, how it was corrected, and what limitation remains. The sample log includes the PDF 403, text-length limit, stale directory, and report-review issues. Keeping the original failure visible makes the project more credible and helps prevent the same mistake from returning.
+
+## Step 13 notes — operations and portfolio handoff
+
+Operational readiness means another person can understand how a run happened and reproduce the basic workflow. Each run folder now keeps the plan, source text, evidence ledger, report, chart data and image, source links, and review output together. The README and operations guide describe setup and safe limits.
+
+The current project is a rule-based, sequential prototype. It demonstrates planning, tools, evidence grounding, and reflection, but has no LLM writer and does not execute parallel agents. The multi-agent strategy is a proposed comparison that should be implemented and measured as a separate milestone; documentation should not claim it was run.
+
+### Final checkpoint
+
+Can a reader find the report's source excerpt, understand its period and unit, see what the automatic reviewer checked, and identify what still needs human review? If yes, the sample is reviewable. The automatic pass is a useful gate, not proof that the report is correct.

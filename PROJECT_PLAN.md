@@ -8,6 +8,12 @@ Example question: **How are Sri Lanka’s tea exports performing in 2026?**
 
 The project should demonstrate task decomposition, tool use, planning, reflection, optional multi-agent research, evaluation, error analysis, and basic operations (run logs, configuration, and reproducible runs).
 
+## Delivered sample and implementation status
+
+The first portfolio sample is complete in `outputs/20261203T124439Z_a9aec414/`: it contains the saved research plan, evidence ledger, inspected Tea Board and CBSL source text, an 864-word cited report, chart and chart data, source references, and a passing deterministic review. The report separates the older Tea Board quarterly values from the newer CBSL two-month series and labels CBSL figures provisional.
+
+Implemented now: rule-based decomposition, approved-domain search and page reading, PDF page extraction, structured evidence records, an inspectable run folder, a deterministic reflection/reviewer pass, a sourced static chart, small evaluation cases, error analysis, and operating guidance. The evaluation set is defined but has not been run as a benchmark. Parallel agent execution and a writer model are design extensions, not implemented capabilities. The sample uses one sequential research process and human source verification.
+
 ## What the first version will do
 
 1. Accept a research question and a reporting date or time range.

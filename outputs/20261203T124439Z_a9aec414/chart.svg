@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Sri Lanka tea export earnings, January–February</title>
+  <desc id="desc">Bar chart comparing tea export earnings of 232.1 million US dollars in January–February 2025 with 236.8 million in January–February 2026, a reported 2.0 percent increase.</desc>
+  <rect width="900" height="520" fill="#fbfaf7"/>
+  <text x="72" y="58" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#183a35">Tea export earnings edged higher</text>
+  <text x="72" y="91" font-family="Arial, sans-serif" font-size="16" fill="#53615d">January–February comparison · US$ million</text>
+  <line x1="120" y1="390" x2="820" y2="390" stroke="#73817c" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#65716c" text-anchor="end">
+    <text x="105" y="394">0</text><text x="105" y="334">50</text><text x="105" y="274">100</text><text x="105" y="214">150</text><text x="105" y="154">200</text><text x="105" y="94">250</text>
+  </g>
+  <g stroke="#d9dfda" stroke-width="1">
+    <line x1="120" y1="330" x2="820" y2="330"/><line x1="120" y1="270" x2="820" y2="270"/><line x1="120" y1="210" x2="820" y2="210"/><line x1="120" y1="150" x2="820" y2="150"/><line x1="120" y1="90" x2="820" y2="90"/>
+  </g>
+  <rect x="250" y="111.4" width="170" height="278.6" rx="7" fill="#6ba899"/>
+  <rect x="520" y="105.8" width="170" height="284.2" rx="7" fill="#18715f"/>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#183a35" text-anchor="middle">
+    <text x="335" y="101">232.1</text><text x="605" y="95">236.8</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#394944" text-anchor="middle">
+    <text x="335" y="421">Jan–Feb 2025</text><text x="605" y="421">Jan–Feb 2026</text>
+  </g>
+  <rect x="350" y="448" width="200" height="34" rx="17" fill="#e4eee9"/>
+  <text x="450" y="470" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#176451">+2.0% year over year</text>
+  <text x="72" y="505" font-family="Arial, sans-serif" font-size="12" fill="#65716c">Source: CBSL, Monthly Economic Indicators, March 2026, p. 21 · 2026 data provisional · Evidence E3</text>
+</svg>

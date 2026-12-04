@@ -8,3 +8,5 @@ dist/
 *.egg-info/
 outputs/*
 !outputs/.gitkeep
+!outputs/20261203T124439Z_a9aec414/
+!outputs/20261203T124439Z_a9aec414/**

@@ -1,0 +1,38 @@
+{
+  "question": "How did Sri Lanka's tea exports perform in the latest early-2026 data reviewed?",
+  "period": "January-February 2026, compared with January-February 2025",
+  "tasks": [
+    {
+      "task_id": "T1",
+      "question": "What were tea export earnings and volume for comparable periods?",
+      "source_targets": ["Central Bank of Sri Lanka", "Sri Lanka Tea Board"],
+      "status": "completed_with_scope_limit",
+      "completion_condition": "At least one inspected official source provides matching periods and units.",
+      "result": "CBSL earnings available for Jan-Feb 2025 and 2026; February volume comparison also available. No continuous monthly series collected."
+    },
+    {
+      "task_id": "T2",
+      "question": "What do export price and value indicate alongside volume?",
+      "source_targets": ["Central Bank of Sri Lanka"],
+      "status": "completed",
+      "completion_condition": "Keep value, volume, and price as separate measures with clear periods.",
+      "result": "CBSL February 2026 table provides year-over-year export volume and US-dollar unit price comparisons."
+    },
+    {
+      "task_id": "T3",
+      "question": "What documented factors explain the observed changes?",
+      "source_targets": ["Sri Lanka Tea Board", "Central Bank of Sri Lanka"],
+      "status": "insufficient_evidence",
+      "completion_condition": "Find a cited explanatory factor or state that evidence is insufficient.",
+      "result": "No causal factor was established from the captured evidence; report states this boundary."
+    },
+    {
+      "task_id": "T4",
+      "question": "What caveats affect interpretation?",
+      "source_targets": ["Central Bank of Sri Lanka", "Sri Lanka Tea Board"],
+      "status": "completed",
+      "completion_condition": "Record provisional status, time windows, units, gaps, and source differences.",
+      "result": "2026 figures are provisional; Tea Board Q1 series is kept separate from CBSL Jan-Feb series."
+    }
+  ]
+}
